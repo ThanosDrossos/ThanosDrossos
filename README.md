@@ -12,6 +12,12 @@ evidence, what a strategy actually returned.
   an information-theoretic measure of how much a model's answer changes when a
   question is paraphrased but its meaning is not. Ongoing research at KIT.
   → [PromptSensitivityFI](https://github.com/ThanosDrossos/PromptSensitivityFI)
+- **DrawingIQ** — turning an archive of ~11,000 engineering drawings into
+  something you can ask questions of. A vision LLM and a deterministic parser
+  extract a structured record from each sheet, and a tool-using agent answers
+  over the result while citing the drawings behind every claim. Extraction
+  quality is scored against a gold set rather than asserted.
+  → [drawing-intelligence](https://github.com/ThanosDrossos/drawing-intelligence)
 - **Grounded agentic reasoning** — an agent over automotive crash telemetry in
   which every quantitative claim must cite the tool result it came from, enforced
   by an automatic citation checker and measured by an evaluation harness.
@@ -36,11 +42,22 @@ positions across 9 pools over roughly 700 days, decomposing each outcome into
 impermanent loss and collected fees. The repository reproduces every figure in
 the paper from committed data.
 
+### Previously
+
+- **A wearable that detects nocturnal jaw clenching** — three electrodes across
+  the forehead pick up the *temporalis* muscle, a per-user linear SVM classifies
+  the frequency spectrum on an Arduino inside the sampling budget of a 1 kHz
+  signal, and escalating feedback interrupts the episode before the teeth take
+  damage. The model is trained per wearer because EMG amplitude varies far too
+  much between people for a shared one to work. KIT Ubiquitous Computing,
+  WS 2025/26.
+  → [JawClenchingProject](https://github.com/ThanosDrossos/JawClenchingProject)
+
 ### Interests
 
 Empirical evaluation of LLMs · robustness and prompt sensitivity · agentic
-systems grounded in real data · on-device machine learning · reproducible
-research
+systems grounded in real data · multimodal document understanding · on-device
+machine learning · reproducible research
 
 ### Elsewhere
 
