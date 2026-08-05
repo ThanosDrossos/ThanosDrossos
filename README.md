@@ -12,11 +12,12 @@ evidence, what a strategy actually returned.
   an information-theoretic measure of how much a model's answer changes when a
   question is paraphrased but its meaning is not. Ongoing research at KIT.
   → [PromptSensitivityFI](https://github.com/ThanosDrossos/PromptSensitivityFI)
-- **DrawingIQ** — turning an archive of ~11,000 engineering drawings into
-  something you can ask questions of. A vision LLM and a deterministic parser
-  extract a structured record from each sheet, and a tool-using agent answers
-  over the result while citing the drawings behind every claim. Extraction
-  quality is scored against a gold set rather than asserted.
+- **DrawingIQ** — turning an archive of engineering drawings into something you
+  can ask questions of. A vision LLM and a deterministic parser extract a
+  structured record from each sheet, and a tool-using agent answers over the
+  result while citing the drawings behind every claim. Extraction quality is
+  scored against a gold set rather than asserted, and difficulty-based model
+  routing holds a full extraction run inside a fixed budget.
   → [drawing-intelligence](https://github.com/ThanosDrossos/drawing-intelligence)
 - **Grounded agentic reasoning** — an agent over automotive crash telemetry in
   which every quantitative claim must cite the tool result it came from, enforced
